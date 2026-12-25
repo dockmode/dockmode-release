@@ -26,4 +26,4 @@ Choose **Check for Update** from the Dock Mode menu. If your version doesn’t s
 
 [Report a bug or request a feature](https://github.com/dockmode/dockmode-release/issues/new/choose). Issues are public. Remove personal information from screenshots and logs.
 
-This repository hosts downloads and tracks issues. The app source is private.
+GitHub’s “Source code” downloads contain this repository’s README and issue templates. The Dock Mode app source is private.
